@@ -1,0 +1,475 @@
+[
+ {
+  "id": "S01",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Compré una vincha NeuroBand para meditar. Hace dos semanas vi que la app compartía mis datos cerebrales con una aseguradora. Nunca me preguntaron. Vivo en Santiago.",
+  "expected": {
+   "technology": {
+    "value": "brain_device",
+    "evidence": "vincha NeuroBand"
+   },
+   "company": {
+    "value": "NeuroBand",
+    "evidence": "NeuroBand"
+   },
+   "data_involved": {
+    "value": [
+     "brain"
+    ],
+    "evidence": "mis datos cerebrales"
+   },
+   "harm": {
+    "value": [
+     "privacy",
+     "consent"
+    ],
+    "evidence": "compartía mis datos cerebrales con una aseguradora. Nunca me preguntaron"
+   },
+   "happened_on": {
+    "value": "2026-11-18",
+    "evidence": "Hace dos semanas"
+   },
+   "happened_on_uncertain": {
+    "value": true,
+    "evidence": "Hace dos semanas"
+   },
+   "country": {
+    "value": "CL",
+    "evidence": "Vivo en Santiago"
+   }
+  }
+ },
+ {
+  "id": "S02",
+  "lang": "en-US",
+  "kind": "product_issue",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "The MindLink EEG headset app stores all brain recordings on servers abroad. To export my own data I have to pay for the Pro plan.",
+  "expected": {
+   "technology": {
+    "value": "brain_device",
+    "evidence": "MindLink EEG headset"
+   },
+   "company": {
+    "value": "MindLink",
+    "evidence": "MindLink"
+   },
+   "data_involved": {
+    "value": [
+     "brain"
+    ],
+    "evidence": "brain recordings"
+   },
+   "harm": {
+    "value": [
+     "pay_to_access_own_data"
+    ],
+    "evidence": "To export my own data I have to pay"
+   }
+  }
+ },
+ {
+  "id": "S03",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Me llamo Valentina Soto. La app PulsoApp me dijo que podría tener Parkinson por cómo muevo el teléfono. Yo no pedí eso. Pasó en marzo, en Valparaíso.",
+  "expected": {
+   "technology": {
+    "value": "app",
+    "evidence": "La app PulsoApp"
+   },
+   "company": {
+    "value": "PulsoApp",
+    "evidence": "PulsoApp"
+   },
+   "data_involved": {
+    "value": [
+     "health",
+     "behaviour"
+    ],
+    "evidence": "por cómo muevo el teléfono"
+   },
+   "harm": {
+    "value": [
+     "inferred"
+    ],
+    "evidence": "podría tener Parkinson por cómo muevo el teléfono"
+   },
+   "happened_on": {
+    "value": "2026-03-15",
+    "evidence": "en marzo"
+   },
+   "happened_on_uncertain": {
+    "value": true,
+    "evidence": "en marzo"
+   },
+   "country": {
+    "value": "CL",
+    "evidence": "Valparaíso"
+   }
+  }
+ },
+ {
+  "id": "S04",
+  "lang": "en-US",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "My name is Daniel Brooks. My insurer's app TypeSafe guessed I was depressed from my typing speed and raised my premium last month.",
+  "expected": {
+   "technology": {
+    "value": "app",
+    "evidence": "app TypeSafe"
+   },
+   "company": {
+    "value": "TypeSafe",
+    "evidence": "TypeSafe"
+   },
+   "data_involved": {
+    "value": [
+     "behaviour",
+     "health"
+    ],
+    "evidence": "from my typing speed"
+   },
+   "harm": {
+    "value": [
+     "inferred",
+     "discrimination"
+    ],
+    "evidence": "guessed I was depressed from my typing speed and raised my premium"
+   },
+   "happened_on": {
+    "value": "2026-11-01",
+    "evidence": "last month"
+   },
+   "happened_on_uncertain": {
+    "value": true,
+    "evidence": "last month"
+   }
+  }
+ },
+ {
+  "id": "S05",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Postulé a un trabajo en Grupo Andes y una IA analizó mi cara en la videoentrevista. Me rechazaron en minutos. Mi RUT es 15.234.567-8.",
+  "expected": {
+   "technology": {
+    "value": "ai_system",
+    "evidence": "una IA analizó mi cara"
+   },
+   "company": {
+    "value": "Grupo Andes",
+    "evidence": "Grupo Andes"
+   },
+   "data_involved": {
+    "value": [
+     "face"
+    ],
+    "evidence": "analizó mi cara"
+   },
+   "harm": {
+    "value": [
+     "denied_service"
+    ],
+    "evidence": "Me rechazaron en minutos"
+   }
+  }
+ },
+ {
+  "id": "S06",
+  "lang": "en-US",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "My SleepRing kept vibrating at night and I got burns on my finger on 20 November.",
+  "expected": {
+   "technology": {
+    "value": "wearable",
+    "evidence": "My SleepRing"
+   },
+   "product": {
+    "value": "SleepRing",
+    "evidence": "SleepRing"
+   },
+   "harm": {
+    "value": [
+     "safety"
+    ],
+    "evidence": "I got burns on my finger"
+   },
+   "happened_on": {
+    "value": "2026-11-20",
+    "evidence": "on 20 November"
+   }
+  }
+ },
+ {
+  "id": "S07",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "El Banco Sur usó un sistema automático y me negó el crédito sin explicación. Fue ayer.",
+  "expected": {
+   "technology": {
+    "value": "ai_system",
+    "evidence": "un sistema automático"
+   },
+   "company": {
+    "value": "Banco Sur",
+    "evidence": "Banco Sur"
+   },
+   "harm": {
+    "value": [
+     "denied_service"
+    ],
+    "evidence": "me negó el crédito"
+   },
+   "happened_on": {
+    "value": "2026-12-01",
+    "evidence": "Fue ayer"
+   }
+  }
+ },
+ {
+  "id": "S08",
+  "lang": "en-US",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "VoiceMood, a call centre tool, labelled me as angry from my voice and the agent hung up.",
+  "expected": {
+   "technology": {
+    "value": "ai_system",
+    "evidence": "a call centre tool"
+   },
+   "product": {
+    "value": "VoiceMood",
+    "evidence": "VoiceMood"
+   },
+   "data_involved": {
+    "value": [
+     "voice"
+    ],
+    "evidence": "from my voice"
+   },
+   "harm": {
+    "value": [
+     "inferred",
+     "denied_service"
+    ],
+    "evidence": "labelled me as angry from my voice and the agent hung up"
+   }
+  }
+ },
+ {
+  "id": "S09",
+  "lang": "es-CL",
+  "kind": "product_issue",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "En los términos de NeuroBand dice que pueden vender los datos de tus ondas cerebrales a terceros. No se puede usar sin aceptar todo.",
+  "expected": {
+   "company": {
+    "value": "NeuroBand",
+    "evidence": "NeuroBand"
+   },
+   "data_involved": {
+    "value": [
+     "brain"
+    ],
+    "evidence": "ondas cerebrales"
+   },
+   "harm": {
+    "value": [
+     "privacy",
+     "consent"
+    ],
+    "evidence": "No se puede usar sin aceptar todo"
+   }
+  }
+ },
+ {
+  "id": "S10",
+  "lang": "en-US",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "The school installed FocusBand headbands that read students' attention. Parents were never asked. My email is ana.fake@example.org.",
+  "expected": {
+   "technology": {
+    "value": "brain_device",
+    "evidence": "FocusBand headbands"
+   },
+   "product": {
+    "value": "FocusBand",
+    "evidence": "FocusBand"
+   },
+   "data_involved": {
+    "value": [
+     "brain"
+    ],
+    "evidence": "read students' attention"
+   },
+   "harm": {
+    "value": [
+     "consent"
+    ],
+    "evidence": "Parents were never asked"
+   }
+  }
+ },
+ {
+  "id": "S11",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Una app de citas, Amorcito, usa mi ubicación todo el tiempo aunque la desactivé. Llámenme al +56 9 1234 5678.",
+  "expected": {
+   "technology": {
+    "value": "app",
+    "evidence": "Una app de citas"
+   },
+   "company": {
+    "value": "Amorcito",
+    "evidence": "Amorcito"
+   },
+   "data_involved": {
+    "value": [
+     "location"
+    ],
+    "evidence": "usa mi ubicación"
+   },
+   "harm": {
+    "value": [
+     "privacy",
+     "consent"
+    ],
+    "evidence": "aunque la desactivé"
+   }
+  }
+ },
+ {
+  "id": "S12",
+  "lang": "en-US",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "The gait AI in the MoveWell app told my employer I might have a balance problem.",
+  "expected": {
+   "technology": {
+    "value": "app",
+    "evidence": "MoveWell app"
+   },
+   "product": {
+    "value": "MoveWell",
+    "evidence": "MoveWell"
+   },
+   "data_involved": {
+    "value": [
+     "health"
+    ],
+    "evidence": "balance problem"
+   },
+   "harm": {
+    "value": [
+     "inferred",
+     "privacy"
+    ],
+    "evidence": "told my employer I might have a balance problem"
+   }
+  }
+ },
+ {
+  "id": "S13",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Mi reloj CardioPlus envió mis datos de salud a una empresa de publicidad, hace unos meses.",
+  "expected": {
+   "technology": {
+    "value": "wearable",
+    "evidence": "Mi reloj CardioPlus"
+   },
+   "product": {
+    "value": "CardioPlus",
+    "evidence": "CardioPlus"
+   },
+   "data_involved": {
+    "value": [
+     "health"
+    ],
+    "evidence": "mis datos de salud"
+   },
+   "harm": {
+    "value": [
+     "privacy"
+    ],
+    "evidence": "envió mis datos de salud a una empresa de publicidad"
+   },
+   "happened_on": {
+    "value": "2026-09-01",
+    "evidence": "hace unos meses"
+   },
+   "happened_on_uncertain": {
+    "value": true,
+    "evidence": "hace unos meses"
+   }
+  }
+ },
+ {
+  "id": "S14",
+  "lang": "en-US",
+  "kind": "product_issue",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "MindLink wants 30 dollars to delete my account and brain data.",
+  "expected": {
+   "company": {
+    "value": "MindLink",
+    "evidence": "MindLink"
+   },
+   "data_involved": {
+    "value": [
+     "brain"
+    ],
+    "evidence": "brain data"
+   },
+   "harm": {
+    "value": [
+     "pay_to_access_own_data"
+    ],
+    "evidence": "wants 30 dollars to delete my account"
+   }
+  }
+ },
+ {
+  "id": "S15",
+  "lang": "es-CL",
+  "kind": "incident",
+  "now": "2026-12-02T14:00:00-03:00",
+  "text": "Con la vincha NeuroBand me dio dolor de cabeza fuerte durante una semana. En Concepción, el 10 de noviembre.",
+  "expected": {
+   "technology": {
+    "value": "brain_device",
+    "evidence": "vincha NeuroBand"
+   },
+   "company": {
+    "value": "NeuroBand",
+    "evidence": "NeuroBand"
+   },
+   "harm": {
+    "value": [
+     "safety"
+    ],
+    "evidence": "me dio dolor de cabeza fuerte"
+   },
+   "happened_on": {
+    "value": "2026-11-10",
+    "evidence": "el 10 de noviembre"
+   },
+   "country": {
+    "value": "CL",
+    "evidence": "En Concepción"
+   }
+  }
+ }
+]

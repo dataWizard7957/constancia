@@ -1,0 +1,16 @@
+{
+  "type": "constancia-advocate-private-key",
+  "alg": "ECDH-P256+HKDF-SHA256+AES-GCM-256",
+  "jwk": {
+    "key_ops": [
+      "deriveBits"
+    ],
+    "ext": true,
+    "kty": "EC",
+    "x": "47WyD4mO-um2gZiRuwoZs6q8syzVJK--EgKv9pZVjLw",
+    "y": "mnv84nLTCg-aCURkO_iyZIKOBnYe8U_gvBuQmAg4JYw",
+    "crv": "P-256",
+    "d": "C9GNTEVpr3UU3PW84Tk34bfYmaOI7J1OBZ04wsRAOb8"
+  },
+  "note": "FAKE DEMO KEY. Public in the repo. Never use for real reports."
+}

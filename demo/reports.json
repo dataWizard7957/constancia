@@ -1,0 +1,548 @@
+[
+ {
+  "id": "R-DA22",
+  "schema_version": 1,
+  "created_at": "2026-12-01T10:00:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "NeuroBand",
+  "product": "NeuroBand Calma",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "privacy",
+   "consent"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-10-02",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "La app de la vincha NeuroBand compartió mis datos cerebrales con una aseguradora. Nunca me preguntaron.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA23",
+  "schema_version": 1,
+  "created_at": "2026-12-02T11:01:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "NeuroBand",
+  "product": "NeuroBand Calma",
+  "data_involved": [
+   "brain",
+   "health"
+  ],
+  "harm": [
+   "privacy"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-10-15",
+  "happened_on_uncertain": true,
+  "country": "CL",
+  "story": "Recibí publicidad de pastillas para dormir justo después de usar la vincha NeuroBand. Creo que vendieron mis datos.",
+  "evidence": [
+   {
+    "url": "https://example.org/fake-ad-screenshot",
+    "note": "Captura del anuncio (falsa)"
+   }
+  ],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter",
+   "evidence": "reporter",
+   "happened_on_uncertain": "reporter"
+  }
+ },
+ {
+  "id": "R-DA24",
+  "schema_version": 1,
+  "created_at": "2026-12-03T12:02:00-03:00",
+  "lang": "en-US",
+  "kind": "product_issue",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "NeuroBand",
+  "product": "NeuroBand Focus",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "privacy",
+   "consent"
+  ],
+  "harm_other": "",
+  "happened_on": "",
+  "happened_on_uncertain": false,
+  "country": "US",
+  "story": "NeuroBand's privacy policy says brain data may be shared with 'partners'. You cannot opt out.",
+  "evidence": [
+   {
+    "url": "https://example.org/fake-neuroband-policy",
+    "note": "Privacy policy, section 4 (invented)"
+   }
+  ],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "country": "reporter",
+   "evidence": "reporter"
+  }
+ },
+ {
+  "id": "R-DA25",
+  "schema_version": 1,
+  "created_at": "2026-12-04T13:03:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "NeuroBand",
+  "product": "NeuroBand Calma",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "privacy"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-11-05",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "Mis datos de la vincha aparecieron en un informe de una empresa de marketing. Uso NeuroBand hace un año.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA26",
+  "schema_version": 1,
+  "created_at": "2026-12-05T14:04:00-03:00",
+  "lang": "en-US",
+  "kind": "product_issue",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "MindLink",
+  "product": "MindLink EEG headset",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "pay_to_access_own_data",
+   "privacy"
+  ],
+  "harm_other": "",
+  "happened_on": "",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "The MindLink EEG headset stores all brain recordings on servers abroad. To export my own raw data I must pay for the Pro plan.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA27",
+  "schema_version": 1,
+  "created_at": "2026-12-06T15:05:00-03:00",
+  "lang": "es-CL",
+  "kind": "product_issue",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "MindLink",
+  "product": "MindLink EEG",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "pay_to_access_own_data"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-11-12",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "MindLink cobra 30 dólares para borrar mi cuenta y mis datos cerebrales.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA28",
+  "schema_version": 1,
+  "created_at": "2026-12-07T16:00:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "app",
+  "technology_other": "",
+  "company": "PulsoApp",
+  "product": "",
+  "data_involved": [
+   "health",
+   "behaviour"
+  ],
+  "harm": [
+   "inferred",
+   "consent"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-03-15",
+  "happened_on_uncertain": true,
+  "country": "CL",
+  "story": "La app PulsoApp me dijo que podría tener Parkinson por cómo muevo el teléfono. Yo no pedí eso.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter",
+   "happened_on_uncertain": "reporter"
+  }
+ },
+ {
+  "id": "R-DA29",
+  "schema_version": 1,
+  "created_at": "2026-12-08T17:01:00-03:00",
+  "lang": "en-US",
+  "kind": "incident",
+  "technology": "app",
+  "technology_other": "",
+  "company": "TypeSafe",
+  "product": "TypeSafe Insurance",
+  "data_involved": [
+   "behaviour",
+   "health"
+  ],
+  "harm": [
+   "inferred",
+   "discrimination"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-11-01",
+  "happened_on_uncertain": true,
+  "country": "US",
+  "story": "My insurer's app guessed I was depressed from my typing speed and raised my premium.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter",
+   "happened_on_uncertain": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2A",
+  "schema_version": 1,
+  "created_at": "2026-12-09T18:02:00-03:00",
+  "lang": "en-US",
+  "kind": "incident",
+  "technology": "ai_system",
+  "technology_other": "",
+  "company": "VoxCare",
+  "product": "VoiceMood",
+  "data_involved": [
+   "voice"
+  ],
+  "harm": [
+   "inferred",
+   "denied_service"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-11-22",
+  "happened_on_uncertain": false,
+  "country": "US",
+  "story": "A call centre tool labelled me as angry from my voice and the agent hung up.",
+  "evidence": [],
+  "contact": "fake.reporter@example.org",
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2B",
+  "schema_version": 1,
+  "created_at": "2026-12-01T19:03:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "ai_system",
+  "technology_other": "",
+  "company": "Grupo Andes",
+  "product": "",
+  "data_involved": [
+   "face"
+  ],
+  "harm": [
+   "denied_service",
+   "discrimination"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-10-28",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "Una IA analizó mi cara en una videoentrevista de trabajo y me rechazaron en minutos.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2C",
+  "schema_version": 1,
+  "created_at": "2026-12-02T10:04:00-03:00",
+  "lang": "en-US",
+  "kind": "incident",
+  "technology": "wearable",
+  "technology_other": "",
+  "company": "Dreamly",
+  "product": "SleepRing",
+  "data_involved": [
+   "health"
+  ],
+  "harm": [
+   "safety"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-11-20",
+  "happened_on_uncertain": false,
+  "country": "US",
+  "story": "My SleepRing overheated at night and burned my finger.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2D",
+  "schema_version": 1,
+  "created_at": "2026-12-03T11:05:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "ai_system",
+  "technology_other": "",
+  "company": "Banco Sur",
+  "product": "",
+  "data_involved": [
+   "behaviour"
+  ],
+  "harm": [
+   "denied_service"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-12-01",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "El banco usó un sistema automático y me negó el crédito sin explicación.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2E",
+  "schema_version": 1,
+  "created_at": "2026-12-04T12:00:00-03:00",
+  "lang": "en-US",
+  "kind": "incident",
+  "technology": "brain_device",
+  "technology_other": "",
+  "company": "FocusEd",
+  "product": "FocusBand",
+  "data_involved": [
+   "brain"
+  ],
+  "harm": [
+   "consent"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-09-10",
+  "happened_on_uncertain": false,
+  "country": "US",
+  "story": "The school made students wear headbands that read attention. Parents were never asked.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2F",
+  "schema_version": 1,
+  "created_at": "2026-12-05T13:01:00-03:00",
+  "lang": "es-CL",
+  "kind": "incident",
+  "technology": "app",
+  "technology_other": "",
+  "company": "Amorcito",
+  "product": "Amorcito",
+  "data_involved": [
+   "location"
+  ],
+  "harm": [
+   "privacy",
+   "consent"
+  ],
+  "harm_other": "",
+  "happened_on": "",
+  "happened_on_uncertain": false,
+  "country": "CL",
+  "story": "La app de citas usa mi ubicación todo el tiempo aunque la desactivé.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "country": "reporter"
+  }
+ },
+ {
+  "id": "R-DA2G",
+  "schema_version": 1,
+  "created_at": "2026-12-06T14:02:00-03:00",
+  "lang": "en-US",
+  "kind": "incident",
+  "technology": "wearable",
+  "technology_other": "",
+  "company": "CardioPlus",
+  "product": "CardioPlus Watch",
+  "data_involved": [
+   "health"
+  ],
+  "harm": [
+   "privacy"
+  ],
+  "harm_other": "",
+  "happened_on": "2026-09-01",
+  "happened_on_uncertain": true,
+  "country": "US",
+  "story": "My watch sent my heart data to an advertising company.",
+  "evidence": [],
+  "contact": null,
+  "fields_source": {
+   "kind": "reporter",
+   "technology": "reporter",
+   "harm": "reporter",
+   "story": "reporter",
+   "company": "reporter",
+   "product": "reporter",
+   "data_involved": "reporter",
+   "happened_on": "reporter",
+   "country": "reporter",
+   "happened_on_uncertain": "reporter"
+  }
+ }
+]
