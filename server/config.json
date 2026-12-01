@@ -1,0 +1,20 @@
+{
+  "_help": "Constancia server settings. Any value can be overridden for one run with an environment variable (names in server/config.py). API keys are never stored here: put the NAME of an environment variable in api_key_env.",
+
+  "ai": {
+    "provider": "ollama",
+    "url": "http://127.0.0.1:11434",
+    "model": "gemma2:2b",
+    "api_key_env": "",
+    "timeout_s": 120,
+    "max_tokens": 800,
+    "temperature": 0
+  },
+
+  "speech": {
+    "mode": "whisper",
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8"
+  }
+}

@@ -1,0 +1,4 @@
+fastapi>=0.110
+uvicorn>=0.29
+pytest>=8
+faster-whisper>=1.0   # optional: in-app microphone (speech to text)
