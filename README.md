@@ -1,8 +1,9 @@
 # Constancia 
+Your story, Your evidence
 
 **A safe, Spanish-first way to report harm from AI and brain technology.**
 
-A person tells what happened in their own words, typed or spoken. Constancia helps turn the story into a structured report, encrypts it on the phone, and sends it to an advocate, who is the only one who can read it. The advocate sees patterns across reports, such as several people reporting the same company for the same harm.
+A person tells what happened in their own words, typed or spoken. Constancia helps turn the story into a structured report, encrypts it on the phon. And then sends it to an advocate, who is the only one who can read it. The advocate sees patterns across reports, such as several people reporting the same company for the same harm.
 
 
 **▶ [2-minute demo video](https://www.youtube.com/watch?v=v961J7xbzIw)**
@@ -11,7 +12,7 @@ A person tells what happened in their own words, typed or spoken. Constancia hel
 
 Harm from AI and neurotechnology mostly becomes visible only when it reaches the news. The main trackers, the [AI Incident Database](https://incidentdatabase.ai/) and the [OECD AI Incidents Monitor](https://oecd.ai/en/incidents), are built largely from published reports. [AJL's Harm Report](https://report.ajl.org/) takes first-hand reports, but for AI in general.
 
-There is no safe, private channel for first-hand reports focused on neurotechnology, or designed for Latin America. A worker in Chile refused a loan by an algorithm, or someone whose brain-data headband shared their recordings, has nowhere built for them.
+There is no private channel for first-hand reports focused on neurotechnology designed for Latin America. A worker in Chile refused a loan by an algorithm, or someone whose brain-data headband shared their recordings, has nowhere built for them.
 
 Constancia is designed to fill that gap:
 
@@ -51,7 +52,7 @@ npm install                              # Playwright, for the end-to-end tests 
 scripts/run-demo.sh                      # starts Ollama if needed, the server and the app; loads 15 fake reports
 ```
 
-On Windows, run the script in Git Bash or WSL.
+Run the script in Git Bash or WSL.
 
 - **Reporter:** http://127.0.0.1:8800/ (use Chrome DevTools mobile view, or an Android phone with `adb reverse tcp:8800 tcp:8800`; the browser's encryption needs `localhost` or HTTPS).
 - **Advocate:** http://127.0.0.1:8800/#/advocate → **Load key file** → `demo/advocate-demo-key.json` → **Fetch and decrypt reports**.
