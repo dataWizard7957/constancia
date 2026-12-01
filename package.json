@@ -1,0 +1,16 @@
+{
+  "name": "constancia",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "test:app": "node --test app/tests/app.test.mjs",
+    "test:server": "python -m pytest server/tests -q",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e.test.mjs",
+    "test": "npm run test:server && npm run test:app && npm run test:e2e"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}

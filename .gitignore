@@ -1,0 +1,20 @@
+server/data/
+node_modules/
+__pycache__/
+.pytest_cache/
+test-results/
+
+# Private notes, kept locally only
+docs/open-questions.md
+docs/tracker-mapping.md
+docs/screenshots/
+CLAUDE.md
+SPEC.md
+progress.md
+notes.md
+docs/demo-video-script.md
+
+# Local settings and secrets
+.env
+.claude/
+.vscode/
